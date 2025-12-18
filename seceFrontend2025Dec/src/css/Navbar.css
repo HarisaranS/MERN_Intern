@@ -2,7 +2,7 @@ nav {
   display: flex;
   list-style-type: none;
   background-color: greenyellow;
-  color: aliceblue;
+  color: black;
   justify-content: space-around;
   padding: 10px;
 }
